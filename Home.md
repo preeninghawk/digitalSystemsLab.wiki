@@ -1,17 +1,15 @@
 Welcome to the digitalSystemsLab wiki!
 
-***
-
 
 ## Testbenching
 
 
 ### 1. Memory Module
 For Design sources, include : 
-* simpleMemory.v
+* **simpleMemory.v**
 
 Simulation sources, include:
-* tb_MEM16x8
+* **tb_MEM16x8**
 
 Disable all others.
 
@@ -94,3 +92,8 @@ Disable all others.
 > 
 > ALL TESTS PASSED!
 > 
+
+
+
+### 2. Input Module
+
