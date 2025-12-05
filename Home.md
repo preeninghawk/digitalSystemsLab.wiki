@@ -5,19 +5,19 @@ Welcome to the digitalSystemsLab wiki!
 
 ***
 
-1. Memory Module
+### 1. Memory Module
 For Design sources, include : 
-> simpleMemory.v
+* simpleMemory.v
 
 Simulation sources, include:
-> tb_MEM16x8
+* tb_MEM16x8
 
 Disable all others.
 
-result:
+**result:**
 <img width="1031" height="345" alt="image" src="https://github.com/user-attachments/assets/e4efc081-fe47-4da3-aac7-14ed3434d50e" />
 
-test log:
+**test log**
 
 
 > ========================================
