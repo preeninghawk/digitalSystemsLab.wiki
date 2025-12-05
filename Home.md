@@ -1,9 +1,10 @@
 Welcome to the digitalSystemsLab wiki!
 
+***
+
 
 ## Testbenching
 
-***
 
 ### 1. Memory Module
 For Design sources, include : 
@@ -20,9 +21,9 @@ Disable all others.
 **test log**
 
 
-> ========================================
+> 
 > Starting MEM16x8 Memory Tests
-> ========================================
+> 
 
 > Test 1: Writing to all 16 addresses...
 >   Writing ADDR=0, DATA=0
@@ -90,6 +91,6 @@ Disable all others.
 >   Write 3: ADDR=8, DATA=100
 >   PASS: Final value at ADDR=8 is 100
 
-> ========================================
+> 
 > ALL TESTS PASSED!
-> ========================================
+> 
