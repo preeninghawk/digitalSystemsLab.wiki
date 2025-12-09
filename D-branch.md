@@ -10,3 +10,7 @@ computational module - success
 <img width="1031" height="401" alt="image" src="https://github.com/user-attachments/assets/2e02c0af-65bd-463e-879a-16d4bea5e355" />
 
 display module - success 
+
+<img width="942" height="464" alt="image" src="https://github.com/user-attachments/assets/797349a4-3300-48a3-8a4f-b0eece7339da" />
+
+control module - sort of?? 
