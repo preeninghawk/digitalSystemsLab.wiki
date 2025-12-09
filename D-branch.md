@@ -6,3 +6,7 @@ MEM module - success
 <img width="1039" height="305" alt="image" src="https://github.com/user-attachments/assets/3447b2a1-d7d0-4c7b-b0b2-e586152e44b4" />
 
 computational module - success
+
+<img width="1031" height="401" alt="image" src="https://github.com/user-attachments/assets/2e02c0af-65bd-463e-879a-16d4bea5e355" />
+
+display module - success 
