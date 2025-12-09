@@ -3,3 +3,6 @@
 MEM module - success
 
 
+<img width="1039" height="305" alt="image" src="https://github.com/user-attachments/assets/3447b2a1-d7d0-4c7b-b0b2-e586152e44b4" />
+
+computational module - success
